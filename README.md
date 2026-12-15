@@ -1,4 +1,3 @@
-# BhumiVerify-SLM
 ---
 base_model: Qwen/Qwen3-4B-Base
 library_name: peft
